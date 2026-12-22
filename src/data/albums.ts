@@ -27,6 +27,7 @@ const coverSrc26 = '/assets/covers/underwater.webp';
 const coverSrc27 = '/assets/covers/hey-johnny.webp';
 const coverSrc28 = '/assets/covers/folk-song-for-goodbye.webp';
 const coverSrc29 = '/assets/covers/posh-blue-mood.webp';
+const coverSrc30 = '/assets/covers/humility.webp';
 
 export const albumCoverSrcs = [
   coverSrc1,
@@ -58,9 +59,22 @@ export const albumCoverSrcs = [
   coverSrc27,
   coverSrc28,
   coverSrc29,
+  coverSrc30,
 ];
 
 export const albums = [
+  {
+    albumId: 'humility',
+    coverSrc: coverSrc30,
+    title: `Humility (It's Christmas Time)`,
+    audioSrc: '/audios/humility.opus',
+    lyricsPath: '/lyrics/humility.txt',
+    appleMusicLink: 'https://music.apple.com/ru/album/humility-its-christmas-time-single/6836790169',
+    spotifyLink: 'https://open.spotify.com/track/5MShzogZ1xO129BOiwtFlM?si=49cf7726f2af41d2',
+    youtubeLink: 'https://youtu.be/C8PqtYiA_Fo?si=lLAsSC94SWDRBpr0',
+    amazonLink:
+      'https://music.amazon.com/albums/B0HS4R6718?marketplaceId=ATVPDKIKX0DER&musicTerritory=US&ref=dm_sh_l9bie3o38NdRA9r3h70X2a7ib',
+  },
   {
     albumId: 'posh-blue-mood',
     coverSrc: coverSrc29,
